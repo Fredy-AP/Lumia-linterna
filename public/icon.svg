@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#1C1E24" />
+      <stop offset="100%" stop-color="#101114" />
+    </radialGradient>
+    <radialGradient id="amberDisc" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFF3C4" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#5A5C66" stroke-opacity="0.55" stroke-width="3" />
+  <circle cx="256" cy="256" r="142" fill="url(#amberDisc)" />
+  <path
+    d="M204 198a78 78 0 1 0 104 0"
+    fill="none"
+    stroke="#1B1610"
+    stroke-width="22"
+    stroke-linecap="round"
+  />
+  <line
+    x1="256"
+    y1="168"
+    x2="256"
+    y2="244"
+    stroke="#1B1610"
+    stroke-width="22"
+    stroke-linecap="round"
+  />
+</svg>

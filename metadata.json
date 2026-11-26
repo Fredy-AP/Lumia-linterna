@@ -1,0 +1,6 @@
+{
+  "name": "Lumia Linterna",
+  "description": "Aplicación de linterna táctil y elegante con control de flash LED, luz de pantalla cálida, modo destello, señal SOS y temporizador.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
